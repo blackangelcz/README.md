@@ -1,9 +1,9 @@
 # Ondřej Michl
 
-**Game Systems Developer · Backend Architect · Stability & Security Focused**
+**Game Systems Developer · Frontend & Backend Developer · Stability & Security Focused**
 
 I design and build scalable systems that are meant to perform under pressure.  
-From complex game mechanics to resilient backend infrastructure, I focus on reliability, clarity, and long-term sustainability.
+From complex game mechanics to modern web applications and resilient backend infrastructure, I focus on reliability, clarity, and long-term sustainability.
 
 ## 🧠 Engineering Philosophy
 
@@ -23,60 +23,61 @@ I don’t just write features — I build foundations.
 ## 🎮 Core Expertise
 
 ### Game Systems Development
-Designing modular and scalable gameplay systems with long-term maintainability in mind.
+Designing modular and scalable gameplay systems (FiveM / Lua) with long-term maintainability in mind.
 
-### Backend Architecture
-Building structured APIs, event-driven systems, and real-time services.
+### Frontend & Web Apps
+Building modern, responsive web applications with React, TypeScript and Tailwind.
+
+### Backend & Data
+Structuring APIs, event-driven services and databases with a focus on reliable, well-modeled data.
 
 ### Stability & Security Engineering
 Hardening systems against crashes, abuse, and unpredictable behavior.
-
-### Advanced Discord Automation
-Developing scalable Discord bots with structured command systems and backend integrations.
 
 ### Performance Optimization
 Identifying bottlenecks, reducing overhead, and improving execution efficiency.
 
 ## 🛠 Technical Stack
 
-### Languages
+### Frontend
+- React
 - TypeScript
 - JavaScript
-- Python
-- C#
+- Tailwind CSS
+- HTML5 & CSS
+- Vite
 
-### Backend & Runtime
+### Backend & Data
 - Node.js
-- Express
-- Next.js
-- REST API design
-- WebSockets & real-time systems
+- Python
+- Supabase
+- PostgreSQL
+- MySQL
 
-### Infrastructure & DevOps
-- Docker
-- Linux environments
-- CI/CD pipelines
-- GitHub Actions
-- Process automation
+### Tools & Game Dev
+- Lua
+- Git
+- Figma
 
-### Architecture & Systems
-- Modular system design
-- Event-driven patterns
-- Scalable bot frameworks
-- Database optimization
-- Fault-tolerant structures
+## 🚀 Featured Projects
+
+### VILI
+A modern onboarding web application built with **React 19, TypeScript, Vite** and **Tailwind CSS** — focused on a clean, guided and intuitive user experience.
+
+### Game Systems (FiveM / Dynasty RP)
+Modular, Lua-based gameplay systems and server-side scripts for FiveM (ESX), designed for stability, performance and long-term maintainability.
 
 ## 📈 Current Focus
 
 - Designing scalable game logic architectures
-- Improving fault-tolerant backend systems
-- Building structured Discord automation frameworks
+- Building modern web applications with React & TypeScript
+- Improving fault-tolerant backend and data systems
 - Refining performance-critical systems
 
 ## 🌍 Contact
 
 📍 Czech Republic  
-🌐 Portfolio: https://angelodev.dynastyrp.eu/  
+🌐 Portfolio: https://angelodev.eu/  
 📸 Instagram: https://instagram.com/ondrixxq  
 
 > “Systems should be built to survive chaos.”
